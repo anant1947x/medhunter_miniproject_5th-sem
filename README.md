@@ -1,3 +1,4 @@
+
 # MedHunter 2.0 🚀
 
 MedHunter 2.0 is a comprehensive platform designed to connect users with nearby pharmacies (shops) to find medicines easily. The project features a dual-architecture system: a main application for end-users to search and locate medicines using interactive maps, and a dedicated barcode scanning module (`bar_sc`) for shop owners to efficiently manage their inventory.
